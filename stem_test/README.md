@@ -10,4 +10,18 @@ the machine they ran on (for example `/mnt/project-files/brief_05/results/` for 
 scripts/f1_tolerant.py was written after the main test was seen and is exploratory.
 No word forms are stored here.
 
+Two follow-up checks sit in their own folders, each with its own plan or note, frozen checksums,
+scripts, results and RESULTS.md:
+- phonemic_test/: the same test on phonemic forms of French verbs, Estonian nouns and verbs, and
+  European Portuguese verbs (Paralex lexicons), 2,500 unused words per table, with spelling twins
+  where the lexicon has them. PLAN.md was frozen before scoring; scripts/explore_*.py were written
+  afterwards and are exploratory.
+- mark_B_check/: a post-hoc control for the comparison with the ending-only guesser (patterns
+  shuffled among words with the same true ending). NOTE.md fixed its reading before scoring. Its
+  frozen list includes ../phonemic_test/scripts/score.py, which the control reuses, so run
+  `sha256sum -c` from inside mark_B_check/.
+The console logs of the scoring runs are not included (the RESULTS.md files still mention
+stats_output.txt); the CSV files hold the same figures. Each folder's plan and scripts are
+byte-for-byte the files that ran, so their checksums still pass.
+
 Author: Ahmad Yasin. License: MIT.

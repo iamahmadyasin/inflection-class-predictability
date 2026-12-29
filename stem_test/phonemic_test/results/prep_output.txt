@@ -1,0 +1,4 @@
+fra_V complete 5316 with #DEF#/no spelling 2 of which in the paper's sample 0 lemmas used before 500 -> 1456 pool 4266 distinct lemmas 4266
+est_N complete 5475 with #DEF#/no spelling 100 of which in the paper's sample 11 lemmas used before 494 -> 970 pool 4527 distinct lemmas 3973
+est_V complete 5076 with #DEF#/no spelling 1 of which in the paper's sample 0 lemmas used before 500 -> 686 pool 4357 distinct lemmas 4241
+por_V complete 4991 with #DEF#/no spelling 0 of which in the paper's sample 0 lemmas used before 500 -> 500 pool 4491 distinct lemmas 4491

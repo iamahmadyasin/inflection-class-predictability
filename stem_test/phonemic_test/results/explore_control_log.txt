@@ -1,0 +1,20 @@
+snd_est_N_1 [0.28455429 0.26880762] ending guessed wrong 0.736
+snd_est_N_2 [0.29577619 0.27915333] ending guessed wrong 0.682
+snd_est_N_3 [0.28720286 0.26656095] ending guessed wrong 0.61
+snd_est_N_4 [0.29940762 0.27591905] ending guessed wrong 0.722
+snd_est_N_5 [0.30442762 0.28902762] ending guessed wrong 0.671
+snd_est_V_1 [0.17777048 0.19223429] ending guessed wrong 0.557
+snd_est_V_2 [0.18290095 0.18104095] ending guessed wrong 0.567
+snd_est_V_3 [0.14751238 0.14300762] ending guessed wrong 0.515
+snd_est_V_4 [0.16091524 0.17352571] ending guessed wrong 0.494
+snd_est_V_5 [0.1715981  0.16799429] ending guessed wrong 0.524
+snd_fra_V_1 [0.14090095 0.11334381] ending guessed wrong 0.21
+snd_fra_V_2 [0.14245714 0.1363    ] ending guessed wrong 0.246
+snd_fra_V_3 [0.16236381 0.14087048] ending guessed wrong 0.252
+snd_fra_V_4 [0.1621419  0.15580762] ending guessed wrong 0.23
+snd_fra_V_5 [0.13723524 0.11753619] ending guessed wrong 0.239
+snd_por_V_1 [0.06669714 0.05531333] ending guessed wrong 0.308
+snd_por_V_2 [0.05493619 0.05234476] ending guessed wrong 0.301
+snd_por_V_3 [0.05944762 0.05130286] ending guessed wrong 0.263
+snd_por_V_4 [0.05987048 0.04951905] ending guessed wrong 0.304
+snd_por_V_5 [0.06157143 0.04940286] ending guessed wrong 0.3
