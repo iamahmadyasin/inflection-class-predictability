@@ -1,0 +1,8 @@
+7c7adbcf080ebd624ed5d60d125ce48d0d2369902581945ebf4d5d1b73b8a918  PLAN.md
+76ba6d4382be23d821746f391b80908f6cf6eafc36a5f589af513eba399a41e0  scripts/confirm_stats.py
+31b874d693b361f778e83db3d401312c94dbed36547080b4e1ed236628512d05  scripts/draw.py
+8a26b20e0a50e3a27fe4310cb2b8f1231741447f0616ec5939022544f8f951a5  scripts/fair.py
+5bcb458a7f5561d28eb1c912b6de17226700e0c9cfc5916fb0fd316f5634d3a6  scripts/floor.py
+709deba16f3df0f0d4d2e34ea44aa4cda76f600c7501b3331ec3fbdd9ed6c934  scripts/word_families.py
+# follow-up script, frozen 17:12Z, before any fresh word was scored
+d2e2f0feab895558f33d86b0e1c0d57383371dcc76d1bfc70ed8a66578f600e8  scripts/followups.py

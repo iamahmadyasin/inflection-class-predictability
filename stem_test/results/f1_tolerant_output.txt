@@ -1,0 +1,13 @@
+F1TOL PRIMARY 37 helps 36 0.973 cut 0.207 [0.162 0.278] E 0.151 N 0.191 marks met patterns 19.0->16.6
+F1TOL all 50 helps 47 0.94 cut 0.196 [0.149 0.266] E 0.15 N 0.181 marks met patterns 20.0->16.3
+F1TOL IE 31 helps 30 0.968 cut 0.21 [0.153 0.27 ] E 0.157 N 0.205 marks met patterns 20.9->16.6
+F1TOL Uralic 8 helps 8 1.0 cut 0.216 [0.16  0.426] E 0.155 N 0.195 marks met patterns 23.1->19.6
+F1TOL Turkic 6 helps 5 0.833 cut 0.062 [-0.15   0.727] E 0.101 N 0.121 NOT met patterns 19.5->12.5
+F1TOL other 5 helps 4 0.8 cut 0.251 [0.019 0.716] E 0.079 N 0.112 marks met patterns 1.9->1.9
+    table  pat_before  pat_after  E_grp  N_exp_grp    cut
+35  tur_N      16.543     10.971  0.078      0.079  0.012
+40  crh_N       4.600      2.267  0.004      0.004 -0.150
+43  sah_N      28.267     15.514  0.243      0.263  0.077
+45  tat_N       7.133      5.667  0.027      0.101  0.727
+46  tyv_N      22.543     14.038  0.124      0.141  0.124
+47  tyv_V      33.895     26.410  0.256      0.268  0.047
