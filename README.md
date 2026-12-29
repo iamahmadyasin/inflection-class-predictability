@@ -6,7 +6,7 @@ This repository contains the analysis pipeline, derived per-table complexity mea
 
 ## Overview
 
-Two major lines of research on morphological complexity appear to point in opposite directions. Cotterell et al. (2019) report a trade-off between paradigm size, counted as the mean number of distinct forms in a paradigm, and irregularity: no language in their sample combines very large paradigms with high irregularity. Guzmán Naranjo (2024) finds that an analogical classifier is less accurate for alternation patterns with higher fragmentation, that is, patterns whose two forms contrast at more separate positions. Using a shared dataset built from UniMorph and cross-checked against hand-curated phonemic lexicons (Paralex), this project evaluates three measures of integrative complexity (Qumín conditional entropy on known words, an analogical classifier on new, held-out words, and a character-level neural Transformer) against shuffled null models that preserve inflection-class counts and class sizes. It also scores one Qumín-style predictor on both known and new words, computes Guzmán Naranjo's fragmentation with his own analogyR package and his choice of proportion, and applies the Pareto test of Cotterell et al. (2019).
+Two major lines of research on morphological complexity appear to point in opposite directions. Cotterell et al. (2019) report a trade-off between paradigm size, counted as the mean number of distinct forms in a paradigm, and irregularity: no language in their sample combines very large paradigms with high irregularity. Guzmán Naranjo (2024) finds that an analogical classifier is less accurate for alternation patterns with higher fragmentation, that is, patterns whose two forms contrast at more separate positions. Using a shared dataset built from UniMorph and cross-checked against phonemic lexicons (Paralex), this project evaluates three measures of integrative complexity (Qumín conditional entropy on known words, an analogical classifier on new, held-out words, and a character-level neural Transformer) against shuffled null models that preserve inflection-class counts and class sizes. It also scores one Qumín-style predictor on both known and new words, computes Guzmán Naranjo's fragmentation with his own analogyR package and his choice of proportion, and applies the Pareto test of Cotterell et al. (2019).
 
 **Key findings:**
 
@@ -35,7 +35,7 @@ Two major lines of research on morphological complexity appear to point in oppos
 ├── results/                # Derived per-table measures and correlation summaries
 │   ├── extended/           # Main 77-table analysis (and 86-table candidate set)
 │   ├── nonie/              # 31 added candidate tables
-│   ├── paralex/            # Hand-curated phonemic lexicon checks
+│   ├── paralex/            # Paralex phonemic lexicon checks
 │   ├── phonemic/           # Epitran IPA checks (36 core tables)
 │   ├── neural_kaggle*.csv  # GPU Transformer runs (366 runs total, 306 used)
 │   ├── known_new_*.csv     # One predictor scored on known and new words
@@ -109,7 +109,7 @@ The neural cross-entropy measure (`src/neural_xent_gpu.py`) was executed on Kagg
 All upstream repositories and exact commit hashes are listed in `data/sources.tsv` and fetched automatically by `src/get_data.sh`:
 
 - **UniMorph:** 59 language repositories from [github.com/unimorph](https://github.com/unimorph) (34 core languages, 25 added languages).
-- **Paralex:** 4 hand-curated phonemic lexicons from [gitlab.com/sbeniamine](https://gitlab.com/sbeniamine) (Vlexique for French verbs, Eesthetic for Estonian nouns and verbs, VeLePor for European Portuguese verbs, and Aravelex for Arabic verbs, excluded during screening).
+- **Paralex:** 4 phonemic lexicons from [gitlab.com/sbeniamine](https://gitlab.com/sbeniamine) (Vlexique for French verbs, Eesthetic for Estonian nouns and verbs, VeLePor for European Portuguese verbs, and Aravelex for Arabic verbs, excluded during screening).
 
 ## Licences
 
