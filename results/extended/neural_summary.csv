@@ -1,0 +1,2 @@
+tables,runs,seeds_per_table,tables_350,seed_rank_agreement_mean,median_bits_150,median_bits_350,median_bits_150_same_tables,rho_150_vs_350,old_cpu_tables,rho_gpu_vs_old_cpu
+89,332,3,65,0.8147713085915335,3.724733333333333,1.9529,3.7083666666666666,0.8320676581315997,18,0.7316821465428276

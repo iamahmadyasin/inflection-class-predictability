@@ -1,0 +1,1 @@
+{"table": "tables/mkd_V.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 15, "dev_bits": 1.8497141538660473, "test_bits_per_form": 0.9555157820337733, "epochs": 61, "secs": 523.6}

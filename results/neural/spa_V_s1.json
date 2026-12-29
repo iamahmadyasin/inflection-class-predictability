@@ -1,0 +1,1 @@
+{"table": "tables/spa_V.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 15, "dev_bits": 3.2518911645558823, "test_bits_per_form": 1.8287252627410375, "epochs": 71, "secs": 988.0}

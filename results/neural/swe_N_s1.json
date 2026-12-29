@@ -1,0 +1,1 @@
+{"table": "tables/swe_N.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 8, "dev_bits": 3.6062791652682686, "test_bits_per_form": 4.628462178254992, "epochs": 56, "secs": 633.3}

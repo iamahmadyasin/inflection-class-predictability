@@ -1,0 +1,1 @@
+{"table": "tables/deu_N.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 8, "dev_bits": 4.407833890630337, "test_bits_per_form": 5.649412832358694, "epochs": 81, "secs": 778.4}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Inflection classes, chance, and the predictability of known and new words"
+authors:
+  - given-names: Ahmad
+    family-names: Yasin
+    orcid: "https://orcid.org/0009-0003-2304-6730"
+    email: iamahmadyasinedu@gmail.com
+  - given-names: Nisa
+    family-names: Fatima
+    orcid: "https://orcid.org/0009-0003-4978-4846"
+version: 0.2.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/iamahmadyasin/inflection-class-predictability"

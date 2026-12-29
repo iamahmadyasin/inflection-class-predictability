@@ -1,0 +1,1 @@
+{"table": "tables/pol_V.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 15, "dev_bits": 2.3193861922681918, "test_bits_per_form": 2.466041491284652, "epochs": 48, "secs": 714.8}

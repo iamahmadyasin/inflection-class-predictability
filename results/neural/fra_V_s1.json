@@ -1,0 +1,1 @@
+{"table": "tables/fra_V.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 15, "dev_bits": 4.532330856625205, "test_bits_per_form": 3.2012120507922734, "epochs": 58, "secs": 718.3}

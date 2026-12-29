@@ -1,0 +1,1 @@
+{"table": "tables/rus_N.tsv", "seed": 1, "n_train_lex": 160, "n_test_lex": 40, "n_cells": 12, "dev_bits": 1.652242371663428, "test_bits_per_form": 4.301842863247237, "epochs": 73, "secs": 787.6}

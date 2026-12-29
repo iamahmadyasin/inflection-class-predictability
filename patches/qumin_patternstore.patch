@@ -1,0 +1,30 @@
+Title: Qumin 4.0 fix for pattern files with missing patterns
+Description: When some cell pairs have no pattern, Qumin 4.0 writes pattern IDs as
+  decimals and cannot read its own pattern files back. This patch drops rows with no
+  pattern and reads decimal pattern IDs.
+Apply from the site-packages folder of the Python environment:
+  patch -p1 < /path/to/inflection-class-predictability/patches/qumin_patternstore.patch
+Author: Ahmad Yasin
+License: MIT
+
+--- a/qumin/representations/patternstore.py
++++ b/qumin/representations/patternstore.py
+@@ -372,7 +372,8 @@
+                 self.cells.append(cell)
+ 
+         # Restore the patterns
+-        table.pattern = table.pattern.astype('int').map(patterns_map).apply(read_pattern)
++        table = table[table.pattern.notna()].copy()
++        table.pattern = table.pattern.astype('float').astype('int').map(patterns_map).apply(read_pattern)
+ 
+         if not defective:
+             table.dropna(axis=0, subset="pattern", inplace=True)
+@@ -389,7 +390,7 @@
+             app_cols = ['applicable', 'applicable_reverse']
+             notdef = table[app_cols].notna().all(axis=1)
+             table.loc[notdef, app_cols] = table.loc[notdef, app_cols].map(
+-                lambda x: tuple(read_pattern(patterns_map[int(y)])
++                lambda x: tuple(read_pattern(patterns_map[int(float(y))])
+                                 for y in x.split(':')) if x is not None else x)
+             table.loc[~notdef, app_cols] = None
+             app_col = table.pop('applicable')
