@@ -1,13 +1,13 @@
 sample,subset,test,n_tables,n_langs,rho,ci_lo,ci_hi
 UniMorph (main),all,classes vs neural,55,34,0.5477277309748539,0.2535052449183209,0.7491478924259363
-UniMorph (main),all,"classes vs neural, chance held constant",55,34,0.4261007505977586,0.12515919264109004,0.6600404011332888
+UniMorph (main),all,"classes vs neural, chance held constant",55,34,0.4093171907363622,0.10929962500272297,0.6515528171886329
 UniMorph (main),nouns,classes vs neural,28,28,0.6447728516694033,0.3290434428527988,0.8366381900788552
 UniMorph (main),nouns,"classes vs neural, chance held constant",28,28,0.5926281925993494,0.1783779891534572,0.8069470292898769
 UniMorph (main),verbs,classes vs neural,27,27,0.42327077276548064,-0.012977676761738942,0.7547959807976864
-UniMorph (main),verbs,"classes vs neural, chance held constant",27,27,0.33103138929080844,-0.061042420980663474,0.6874268941844914
+UniMorph (main),verbs,"classes vs neural, chance held constant",27,27,0.3149730403407902,-0.09849680142325228,0.6703621042644329
 Paralex versions swapped in,all,classes vs neural,56,35,0.5601722969773562,0.3008187985770761,0.7296597328037154
-Paralex versions swapped in,all,"classes vs neural, chance held constant",56,35,0.4470450927407614,0.10448225579519234,0.6696622791110153
+Paralex versions swapped in,all,"classes vs neural, chance held constant",56,35,0.4345910693258403,0.08175915917289046,0.6614037630502222
 Paralex versions swapped in,nouns,classes vs neural,28,28,0.685823754789272,0.39726779770181264,0.8505935722294361
 Paralex versions swapped in,nouns,"classes vs neural, chance held constant",28,28,0.6919834051203473,0.35939377384199167,0.8506217608130163
 Paralex versions swapped in,verbs,classes vs neural,28,28,0.39802785038545874,-0.027659534154515757,0.7069888256729324
-Paralex versions swapped in,verbs,"classes vs neural, chance held constant",28,28,0.295162647265949,-0.1408273500047216,0.6565418242277316
+Paralex versions swapped in,verbs,"classes vs neural, chance held constant",28,28,0.2808849143408046,-0.16892262328247837,0.6445831006748965

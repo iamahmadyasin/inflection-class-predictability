@@ -1,7 +1,8 @@
 # Title: Tables from the Paralex lexicons
 # Description: Builds tables and Qumin packages from the Vlexique, Eesthetic, European
 #   Portuguese and Aravelex lexicons by the same rules as prep_unimorph.py, one symbol per
-#   segment.
+#   segment. Sampled lexemes with a placeholder form such as "#DEF#" in a sampled cell
+#   are left out.
 # Inputs: PARALEX_DIR (as cloned by src/get_data.sh), OUT_DIR
 # Outputs: OUT_DIR/tables/, OUT_DIR/cells/, OUT_DIR/onehot/, OUT_DIR/feat/,
 #   OUT_DIR/paralex_inventory.csv
@@ -51,6 +52,10 @@ for name, (repo, par, snd, pos) in LEX.items():
     lexs = sorted(random.sample(lexs, min(N_LEX, len(lexs))))
     random.seed(1)
     cells = sorted(random.sample(core, min(N_CELLS, len(core))))
+    # leave out sampled lexemes with a placeholder such as "#DEF#" (a defective cell) in a
+    # sampled cell: the placeholder is not a form
+    ph = d[d.lexeme.isin(lexs) & d.cell.isin(cells) & d.phon_form.str.contains("#", regex=False)]
+    lexs = [x for x in lexs if x not in set(ph.lexeme)]
     if len(lexs) < MIN_LEX:
         print(name, "too few complete lexemes", len(lexs))
         continue

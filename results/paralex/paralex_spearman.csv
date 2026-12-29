@@ -2,36 +2,36 @@ sample,subset,test,n_tables,n_langs,rho,ci_lo,ci_hi
 UniMorph (main),all,cells vs Qumin entropy,55,34,-0.34339695982937146,-0.5753393263910229,-0.10660551980541891
 UniMorph (main),all,classes vs Qumin entropy,55,34,0.3878405258857502,0.11930129455026642,0.6268723158982694
 UniMorph (main),all,"classes vs Qumin entropy, chance held constant",55,34,-0.1784295186750093,-0.4952621038146241,0.1842955084123988
-UniMorph (main),all,classes vs analogical error,55,34,0.744903493991191,0.5744240390357847,0.8537107150386568
-UniMorph (main),all,"classes vs analogical error, chance held constant",55,34,0.5466093302481406,0.27525917319363297,0.7433919518526685
+UniMorph (main),all,classes vs analogical error,55,34,0.744217944638523,0.5744240390357847,0.8544119082672442
+UniMorph (main),all,"classes vs analogical error, chance held constant",55,34,0.5258450627519978,0.2501926385866497,0.7162936044242486
 UniMorph (main),all,classes vs analogical error as share of chance,54,33,0.4890583390416506,0.19882567732121126,0.6739676118271869
 UniMorph (main),nouns,cells vs Qumin entropy,28,28,-0.15336184432452188,-0.5165394497168235,0.2128438421551747
 UniMorph (main),nouns,classes vs Qumin entropy,28,28,0.46852764094143406,0.07468192992450487,0.8074180099823504
 UniMorph (main),nouns,"classes vs Qumin entropy, chance held constant",28,28,-0.17375608079796448,-0.5209459888458731,0.3862695767127021
-UniMorph (main),nouns,classes vs analogical error,28,28,0.7274220032840722,0.4734772497733688,0.862725585010907
-UniMorph (main),nouns,"classes vs analogical error, chance held constant",28,28,0.5004672204200804,-0.03285419117025924,0.7833749521645458
+UniMorph (main),nouns,classes vs analogical error,28,28,0.7285166940339354,0.4745498570340949,0.8663081140271911
+UniMorph (main),nouns,"classes vs analogical error, chance held constant",28,28,0.5081241621742292,-0.03285419117025924,0.7887659510796671
 UniMorph (main),nouns,classes vs analogical error as share of chance,27,27,0.22039072039072038,-0.21726376752356066,0.6029120523763671
 UniMorph (main),verbs,cells vs Qumin entropy,27,27,-0.16373916490339907,-0.539040416539522,0.22930158650432783
 UniMorph (main),verbs,classes vs Qumin entropy,27,27,0.2980608039098911,-0.13923702531864068,0.6317231672302352
 UniMorph (main),verbs,"classes vs Qumin entropy, chance held constant",27,27,-0.009855642736013925,-0.4622755368035392,0.44777431106926324
-UniMorph (main),verbs,classes vs analogical error,27,27,0.7982898989963683,0.5841613111899702,0.9183569242071273
-UniMorph (main),verbs,"classes vs analogical error, chance held constant",27,27,0.7246864685943599,0.42249515818950667,0.8785014246222564
+UniMorph (main),verbs,classes vs analogical error,27,27,0.7934036563093209,0.5829371040704013,0.9181929562294915
+UniMorph (main),verbs,"classes vs analogical error, chance held constant",27,27,0.7086799721058332,0.40259920434701824,0.8686833780930313
 UniMorph (main),verbs,classes vs analogical error as share of chance,27,27,0.7683616625382028,0.5715272568294669,0.8799026860399286
 Paralex versions swapped in,all,cells vs Qumin entropy,56,35,-0.29200787677838297,-0.49304575444401516,-0.062196007303014236
 Paralex versions swapped in,all,classes vs Qumin entropy,56,35,0.2881315436277937,-0.005579939748959892,0.5576141061286488
-Paralex versions swapped in,all,"classes vs Qumin entropy, chance held constant",56,35,-0.23053681505868495,-0.4930432860455635,0.0982745638086541
-Paralex versions swapped in,all,classes vs analogical error,56,35,0.736651413593422,0.5453556484839355,0.8461574171965642
-Paralex versions swapped in,all,"classes vs analogical error, chance held constant",56,35,0.5674178247562847,0.2801939005433391,0.7470172895631438
+Paralex versions swapped in,all,"classes vs Qumin entropy, chance held constant",56,35,-0.21583485584412684,-0.4723285985149978,0.10696305909328191
+Paralex versions swapped in,all,classes vs analogical error,56,35,0.7356942795061544,0.5446354087440098,0.8462953665502632
+Paralex versions swapped in,all,"classes vs analogical error, chance held constant",56,35,0.5501136720031903,0.25584996957967976,0.7365885220380047
 Paralex versions swapped in,all,classes vs analogical error as share of chance,55,34,0.5303456860956511,0.2389595330786282,0.7284978561403099
 Paralex versions swapped in,nouns,cells vs Qumin entropy,28,28,-0.13931973649588522,-0.47893093159101646,0.22026482454542196
 Paralex versions swapped in,nouns,classes vs Qumin entropy,28,28,0.3415435139573071,-0.06865683641241647,0.7372200722657891
-Paralex versions swapped in,nouns,"classes vs Qumin entropy, chance held constant",28,28,-0.24465840032627825,-0.5782551139823372,0.2827533887266977
-Paralex versions swapped in,nouns,classes vs analogical error,28,28,0.7531472359058566,0.5032522637436828,0.874947831600951
-Paralex versions swapped in,nouns,"classes vs analogical error, chance held constant",28,28,0.6249850767552807,0.14165694388897124,0.8226405904395023
+Paralex versions swapped in,nouns,"classes vs Qumin entropy, chance held constant",28,28,-0.225569093272766,-0.5460224793969007,0.28673154293412784
+Paralex versions swapped in,nouns,classes vs analogical error,28,28,0.7487684729064039,0.4974543354166751,0.8817167703549511
+Paralex versions swapped in,nouns,"classes vs analogical error, chance held constant",28,28,0.6202456115954205,0.14161235783848664,0.8227582214181278
 Paralex versions swapped in,nouns,classes vs analogical error as share of chance,27,27,0.27472527472527475,-0.1591816154469953,0.6501200983177754
 Paralex versions swapped in,verbs,cells vs Qumin entropy,28,28,-0.025257504054720246,-0.4017184048197439,0.3709721163646205
 Paralex versions swapped in,verbs,classes vs Qumin entropy,28,28,0.19065890149227754,-0.2293045127091168,0.5669034249903293
 Paralex versions swapped in,verbs,"classes vs Qumin entropy, chance held constant",28,28,-0.08081817761577374,-0.47780581170838793,0.37806146324917717
 Paralex versions swapped in,verbs,classes vs analogical error,28,28,0.7563350962933597,0.4659614437377278,0.9019292270316065
-Paralex versions swapped in,verbs,"classes vs analogical error, chance held constant",28,28,0.7087989745571135,0.3809528190603605,0.8756424364069044
+Paralex versions swapped in,verbs,"classes vs analogical error, chance held constant",28,28,0.7003665637108166,0.35698304630672134,0.8702337974997456
 Paralex versions swapped in,verbs,classes vs analogical error as share of chance,28,28,0.7768802365403724,0.5303740630627417,0.8942284684380032

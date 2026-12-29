@@ -12,10 +12,10 @@ Two major lines of research on morphological complexity appear to point in oppos
 
 - **Two unrelated dimensions of size:** Paradigm cell count and inflection-class count are uncorrelated (ρ = +0.02) and point in opposite directions against predictability.
 - **Known words follow chance:** Once the arithmetic chance baseline is held constant, conditional entropy on known words shows no dependence on the number of inflection classes (ρ = +0.02, 95% CI [−0.23, 0.29]), supporting the low conditional entropy conjecture.
-- **New words get harder beyond chance:** Held-out prediction error rises substantially with the number of inflection classes even after controlling for chance (ρ = +0.59, 95% CI [0.39, 0.73]). The result holds in mixed-effects models, outside Indo-European, with whole-word SVMs, on Epitran IPA and Paralex phonemic lexicons, and with a neural Transformer.
+- **New words get harder beyond chance:** Held-out prediction error rises with the number of inflection classes beyond chance, against a shuffle that keeps what each word's visible exponent reveals (ρ = +0.39, 95% CI [0.14, 0.57]) and more clearly against a shuffle that keeps only the classes (ρ = +0.56, [0.36, 0.71]). Against the stricter shuffle the effect holds within Indo-European (ρ = +0.58) but is not detectable in the other families (ρ = +0.21, [−0.31, 0.56]). Against the lenient shuffle it holds in mixed-effects models, with whole-word SVMs, on Epitran IPA and Paralex phonemic lexicons, and with a neural Transformer.
 - **The difference lies between known and new words:** Scored on known words, one Qumín-style predictor shows no clear link with the number of classes once chance is held constant (ρ = +0.20, [−0.03, 0.42]). Scored on new words, it does (ρ = +0.57, [0.36, 0.73]). The extra cost of new over known words grows with the number of classes, but in bits most of that growth also appears in shuffled tables with the same classes; in error counts, part of it exceeds the shuffled baseline (ρ = +0.43, [0.11, 0.66]).
-- **Fragmentation is a different property:** Guzmán Naranjo's fragmentation predicts held-out error within tables, but across tables it is unrelated to the number of classes (ρ = +0.11, [−0.18, 0.35]) and rises with the number of cells (ρ = +0.79).
-- **Small classes carry most of the effect:** The number of classes moves almost in step with the share of words that are alone in their class (ρ = +0.93). Counting only classes of at least five words, the link with held-out error falls to ρ = +0.21 ([−0.09, 0.48]).
+- **Fragmentation is a different property:** Guzmán Naranjo's fragmentation predicts held-out error within tables, but across tables it is unrelated to the number of classes (ρ = +0.09, [−0.19, 0.34]) and rises with the number of cells (ρ = +0.80).
+- **Small classes carry most of the effect:** The number of classes moves almost in step with the share of words that are alone in their class (ρ = +0.93). Counting only classes of at least five words, the link with held-out error falls to ρ = +0.22 ([−0.05, 0.48]), and to ρ = +0.17 ([−0.06, 0.41]) against the stricter shuffle.
 
 ## Repository Structure
 
@@ -40,6 +40,7 @@ Two major lines of research on morphological complexity appear to point in oppos
 │   ├── neural_kaggle*.csv  # GPU Transformer runs (366 runs total, 306 used)
 │   ├── known_new_*.csv     # One predictor scored on known and new words
 │   ├── known_new_null_*.csv # The same, against shuffled tables
+│   ├── null_strict_*.csv   # Stricter shuffles for held-out error
 │   ├── gn_fragmentation_pick_by_table.csv  # Fragmentation, Guzmán Naranjo's way
 │   ├── pareto_test.csv     # Pareto test of Cotterell et al. (2019)
 │   ├── class_size*.csv     # Class sizes and the small-class analysis
@@ -83,7 +84,7 @@ patch -p1 < /path/to/inflection-class-predictability/patches/qumin_patternstore.
 
 ## Reproducing the Results
 
-### 1. Fast Path: Analysis and Figures Only (~55 minutes)
+### 1. Fast Path: Analysis and Figures Only (~65 minutes)
 
 To recompute all correlations, mixed-effects models, and figures (`figures/`) directly from the derived measures in `results/`:
 
@@ -110,7 +111,7 @@ The neural cross-entropy measure (`src/neural_xent_gpu.py`) was executed on Kagg
 All upstream repositories and exact commit hashes are listed in `data/sources.tsv` and fetched automatically by `src/get_data.sh`:
 
 - **UniMorph:** 59 language repositories from [github.com/unimorph](https://github.com/unimorph) (34 core languages, 25 added languages).
-- **Paralex:** 4 phonemic lexicons from [gitlab.com/sbeniamine](https://gitlab.com/sbeniamine) (Vlexique for French verbs, Eesthetic for Estonian nouns and verbs, VeLePor for European Portuguese verbs, and Aravelex for Arabic verbs, excluded during screening).
+- **Paralex:** 4 phonemic lexicons from [gitlab.com/sbeniamine](https://gitlab.com/sbeniamine) (Vlexique for French verbs, Eesthetic for Estonian nouns and verbs, VeLePor for European Portuguese verbs, and Aravelex for Arabic verbs, excluded during screening). Sampled words with a placeholder such as "#DEF#" for a defective cell are left out; the neural Paralex results in `results/neural_kaggle_3.csv` were computed before this and still include 11 such Estonian nouns.
 
 ## Licences
 

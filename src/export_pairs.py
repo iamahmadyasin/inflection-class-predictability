@@ -17,9 +17,20 @@ PKG, QOUT, name, out = sys.argv[1:5]
 
 
 def one_char_per_segment(s):
-    return "".join(
-        (chr(19968 + int(t[1:4])) if re.fullmatch("Q\\d{3}q", t) else t for t in s.split(" "))
-    )
+    """One character per segment: Q###q segment ids become one character each, and the
+    X<code>x ids that to_paralex.py writes for non-letter characters (such as vowel signs,
+    apostrophes and hyphens) become one stand-in character each."""
+    out = []
+    for t in s.split(" "):
+        if re.fullmatch("Q\\d{3}q", t):
+            out.append(chr(19968 + int(t[1:4])))
+        elif re.fullmatch("X\\d+x", t):
+            # a letter-like stand-in, unique to each character: analogyR can misread
+            # punctuation such as hyphens
+            out.append(chr(0x3400 + int(t[1:-1])))
+        else:
+            out.append(t)
+    return "".join(out)
 
 
 forms = pd.read_csv(f"{PKG}/{name}/forms.csv", dtype=str).set_index("form_id")

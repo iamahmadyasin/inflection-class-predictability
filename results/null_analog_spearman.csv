@@ -1,38 +1,38 @@
 sample,subset,test,x,y,control,n_tables,n_langs,n_genera,rho,ci_lang_lo,ci_lang_hi,ci_genus_lo,ci_genus_hi
-main,all,classes vs analogical error,E_classes,I_analog,,55,34,13,0.744903493991191,0.5744240390357847,0.8537107150386568,0.5918506096867857,0.8825818201704265
-main,all,classes vs analogical error expected by chance,E_classes,analog_null_mean,,55,34,13,0.6295868765634436,0.4208440886442958,0.7747821273815862,0.38991420043621794,0.7924969067859818
+main,all,classes vs analogical error,E_classes,I_analog,,55,34,13,0.744217944638523,0.5744240390357847,0.8544119082672442,0.5897417582218529,0.8845272028743602
+main,all,classes vs analogical error expected by chance,E_classes,analog_null_mean,,55,34,13,0.6486018507137636,0.4445132618112705,0.7907443406071553,0.41524635802041987,0.8194165283515944
 main,all,classes vs majority-class baseline error,E_classes,majority_baseline,,55,34,13,0.6191593100939132,0.399220767008006,0.7733300993995098,0.3537607584733593,0.8082216028361954
-main,all,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,55,34,13,0.5466093302481406,0.27525917319363297,0.7433919518526685,0.2383563973146461,0.7991983780865133
+main,all,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,55,34,13,0.5258450627519978,0.2501926385866497,0.7162936044242486,0.2274393427141375,0.7796615298014715
 main,all,classes vs analogical error as share of chance,E_classes,analog_ratio,,54,33,12,0.4890583390416506,0.19882567732121126,0.6739676118271869,0.23142104763919422,0.7119301015598543
-main,all,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,55,34,13,-0.2943893246536269,-0.5696148480610276,-0.0007115874678762346,-0.5345070195694336,0.10333643355896402
-main,all,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,55,34,13,0.5714595077661654,0.35775638398188225,0.7513584926287975,0.4275657937654914,0.7894574006660247
-main,all,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,55,34,13,0.5463066121608027,0.26405847840113017,0.739620897528719,0.23188151949114458,0.7907106413384404
+main,all,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,55,34,13,-0.31109507993180185,-0.5820181972286145,-0.022924851681234325,-0.5432748850615938,0.06326794762089563
+main,all,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,55,34,13,0.6336280095896976,0.4381210897124629,0.8018039540817482,0.5161770979947496,0.8556622151755812
+main,all,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,55,34,13,0.5250963326287633,0.25441603112577754,0.7217871150998342,0.20854863731803747,0.7664115491284077
 main,all,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,54,33,12,0.05241090146750523,-0.19990120710523734,0.3326801100928,-0.23137497594945072,0.27381890642404144
-main,nouns,classes vs analogical error,E_classes,I_analog,,28,28,12,0.7274220032840722,0.4734772497733688,0.862725585010907,0.5178017687134522,0.9022814135497191
+main,nouns,classes vs analogical error,E_classes,I_analog,,28,28,12,0.7285166940339354,0.4745498570340949,0.8663081140271911,0.5178017687134522,0.9133521648926451
 main,nouns,classes vs analogical error expected by chance,E_classes,analog_null_mean,,28,28,12,0.6721401204159826,0.3474421015486208,0.8769851321585902,0.32607126554832827,0.8731534481195302
 main,nouns,classes vs majority-class baseline error,E_classes,majority_baseline,,28,28,12,0.6064586754241927,0.2582677813235869,0.831168675129934,0.1833668754412692,0.8484035989801362
-main,nouns,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,28,28,12,0.5004672204200804,-0.03285419117025924,0.7833749521645458,-0.031639178917648926,0.8458055471778595
+main,nouns,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,28,28,12,0.5081241621742292,-0.03285419117025924,0.7887659510796671,-0.031639178917648926,0.8619752930792468
 main,nouns,classes vs analogical error as share of chance,E_classes,analog_ratio,,27,27,11,0.22039072039072038,-0.21726376752356066,0.6029120523763671,-0.20082116788321164,0.7000163704396632
 main,nouns,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,28,28,12,-0.4417077175697865,-0.7515340439906916,-0.052196901517831164,-0.7214037557966912,0.019177280242424287
 main,nouns,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,28,28,12,0.6343732895457033,0.2967909900499187,0.8422850974479967,0.42013010719457083,0.849129827668415
 main,nouns,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,28,28,12,0.5213187225748314,-0.015082529464175294,0.7893609985485424,-0.007926232821033267,0.8458692456670717
 main,nouns,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,27,27,11,0.15323565323565325,-0.19491097882641997,0.49554248504528553,-0.346952672724746,0.5706584186819207
-main,verbs,classes vs analogical error,E_classes,I_analog,,27,27,10,0.7982898989963683,0.5841613111899702,0.9183569242071273,0.6043249907940323,0.9332967628863057
-main,verbs,classes vs analogical error expected by chance,E_classes,analog_null_mean,,27,27,10,0.4870973178650372,0.10468605232241347,0.7452751876220647,0.24341698801689252,0.7357672149098552
+main,verbs,classes vs analogical error,E_classes,I_analog,,27,27,10,0.7934036563093209,0.5829371040704013,0.9181929562294915,0.6013485050869303,0.9226047769325969
+main,verbs,classes vs analogical error expected by chance,E_classes,analog_null_mean,,27,27,10,0.5090854099567504,0.10468605232241347,0.7836213248595849,0.2691100448415393,0.8469331537367707
 main,verbs,classes vs majority-class baseline error,E_classes,majority_baseline,,27,27,10,0.525881869193476,0.14122724786738375,0.7845407525311566,0.28176880116053843,0.8367329119557462
-main,verbs,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,27,27,10,0.7246864685943599,0.42249515818950667,0.8785014246222564,0.35780715993299744,0.9159165126116978
+main,verbs,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,27,27,10,0.7086799721058332,0.40259920434701824,0.8686833780930313,0.28134518868066816,0.8745403760567397
 main,verbs,classes vs analogical error as share of chance,E_classes,analog_ratio,,27,27,10,0.7683616625382028,0.5715272568294669,0.8799026860399286,0.5623213844508416,0.892318696032351
-main,verbs,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,27,27,10,0.04886242687047395,-0.3754731700377943,0.4731611768861023,-0.3190579142859978,0.5452882305330368
-main,verbs,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,27,27,10,0.4877080982009181,0.13816968165506968,0.7765005342529604,0.19286077959837133,0.8616534358914402
-main,verbs,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,27,27,10,0.7134855920395085,0.4123763704722777,0.88453944924667,0.29650505867536303,0.9026335528113442
+main,verbs,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,27,27,10,0.025347383939058363,-0.39134869676064593,0.44486421274144433,-0.33463436419107795,0.4735707311432864
+main,verbs,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,27,27,10,0.6168881392397336,0.29612403676709387,0.8406656596129409,0.41650039715768705,0.9387191648472986
+main,verbs,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,27,27,10,0.7037730506973281,0.39161198543309844,0.8789935568900223,0.1893722012766702,0.8735052689909187
 main,verbs,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,27,27,10,-0.029914529914529916,-0.4128097631931987,0.34464011106435444,-0.38015958458553656,0.37776392750109117
 Indo-European only,all,classes vs analogical error,E_classes,I_analog,,43,27,7,0.757391547690575,0.5661776824996575,0.8622070423486333,0.5679854991407913,0.9182816050791384
 Indo-European only,all,classes vs analogical error expected by chance,E_classes,analog_null_mean,,43,27,7,0.6833818042728101,0.4536722910474937,0.8247390682534246,0.4657999510123637,0.8773892158259969
 Indo-European only,all,classes vs majority-class baseline error,E_classes,majority_baseline,,43,27,7,0.6673715332477427,0.45472574492789825,0.8068234993394503,0.43332878800842756,0.8851886075111908
 Indo-European only,all,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,43,27,7,0.49289796495594246,0.12601866455442234,0.7418810551629967,-0.11939995361985699,0.80634507137089
 Indo-European only,all,classes vs analogical error as share of chance,E_classes,analog_ratio,,42,26,6,0.47639503348524187,0.1725443004724207,0.6902824693975357,0.10863917813532077,0.689712883229069
-Indo-European only,all,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,43,27,7,-0.49745120397226217,-0.7001107852387561,-0.23547414477443446,-0.7091743202168533,-0.10586972553177904
-Indo-European only,all,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,43,27,7,0.5931352293909439,0.34364273783932753,0.776838900873534,0.5052374025319809,0.8525920670083088
+Indo-European only,all,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,43,27,7,-0.5000944090943252,-0.7042767606641827,-0.24313587974287987,-0.7091743202168533,-0.10586972553177904
+Indo-European only,all,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,43,27,7,0.5937393905617011,0.3449265375797038,0.7746247577599955,0.5052374025319809,0.8525920670083088
 Indo-European only,all,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,43,27,7,0.5121574738600817,0.1655729928027835,0.7519733493799793,-0.126317387084902,0.7961139904598464
 Indo-European only,all,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,42,26,6,0.09294222510331417,-0.22308081946200156,0.4040587153745889,-0.2465657802138654,0.48722466960352434
 Indo-European only,nouns,classes vs analogical error,E_classes,I_analog,,22,22,7,0.7481648785996614,0.4011341833834159,0.9033675780523308,0.6124771564019393,1.0
@@ -49,18 +49,18 @@ Indo-European only,verbs,classes vs analogical error expected by chance,E_classe
 Indo-European only,verbs,classes vs majority-class baseline error,E_classes,majority_baseline,,21,21,5,0.45498884153549035,-0.01640262582227813,0.7695961187107014,0.27915818960509514,0.7898040833556533
 Indo-European only,verbs,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,21,21,5,0.7315104276962653,0.3135531792850998,0.9149604683868,-0.1904825956500644,0.8918261247548147
 Indo-European only,verbs,classes vs analogical error as share of chance,E_classes,analog_ratio,,21,21,5,0.766331205957633,0.5179517387824394,0.8860694715785239,0.5023041474654377,0.8777280968684785
-Indo-European only,verbs,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,21,21,5,-0.15014631770671183,-0.5959842516512329,0.394949094892281,-0.7216730038022813,0.1844660194174757
-Indo-European only,verbs,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,21,21,5,0.5680860678600265,0.16285491712928038,0.8466021277487511,0.4089029106082049,0.9310407183388413
+Indo-European only,verbs,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,21,21,5,-0.16509595107144934,-0.5968325096802927,0.3760457759871705,-0.7216730038022813,0.1844660194174757
+Indo-European only,verbs,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,21,21,5,0.571985972216045,0.1701676495359991,0.8519781485769995,0.4089029106082049,0.9310407183388413
 Indo-European only,verbs,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,21,21,5,0.7729959546434277,0.3931650009884833,0.9316994146967594,-0.1904825956500644,0.8972371406880834
 Indo-European only,verbs,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,21,21,5,-0.04025974025974026,-0.4706636005256242,0.4344539310544762,-0.40621118012422364,0.306890756302521
 non-Indo-European only,all,classes vs analogical error,E_classes,I_analog,,12,7,6,0.7132867132867133,0.08272972834575108,0.9720183901115464,0.009999999999999998,0.9829059829059827
-non-Indo-European only,all,classes vs analogical error expected by chance,E_classes,analog_null_mean,,12,7,6,0.4125874125874127,-0.1056694756554307,0.8913526999845273,0.023218690052069123,0.8921525937145022
+non-Indo-European only,all,classes vs analogical error expected by chance,E_classes,analog_null_mean,,12,7,6,0.5594405594405596,0.03914590747330961,0.9999999999999998,0.11666666666666665,1.0
 non-Indo-European only,all,classes vs majority-class baseline error,E_classes,majority_baseline,,12,7,6,0.41958041958041964,-0.13746524471529228,0.9632298136645958,-0.015659955257270694,0.9999999999999999
-non-Indo-European only,all,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,12,7,6,0.6437229828668195,-0.10321911826473837,0.9717011916133467,-0.26534273944850867,0.9820270456689847
+non-Indo-European only,all,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,12,7,6,0.5648156996951799,-0.1984613313032592,0.9434014490267906,-0.7615054046512357,0.9540995435221433
 non-Indo-European only,all,classes vs analogical error as share of chance,E_classes,analog_ratio,,12,7,6,0.6293706293706295,-0.10805728221561582,0.9179275298276622,-0.3416149068322981,0.8586572438162543
-non-Indo-European only,all,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,12,7,6,0.3636363636363637,-0.4953271028037383,0.9081272084805654,-0.5897218368824507,0.8201521739130433
-non-Indo-European only,all,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,12,7,6,0.6713286713286714,0.40422002621760617,0.9415791624106231,0.3641576155594847,0.9494662921348316
-non-Indo-European only,all,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,12,7,6,0.6437229828668195,-0.10321911826473837,0.9717011916133467,-0.26534273944850867,0.9820270456689847
+non-Indo-European only,all,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,12,7,6,0.2447552447552448,-0.5944016696045498,0.9081272084805654,-0.6901838235294118,0.7222222222222222
+non-Indo-European only,all,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,12,7,6,0.8111888111888113,0.5017348754448399,0.9999999999999999,0.4943247126436781,0.9999999999999999
+non-Indo-European only,all,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,12,7,6,0.5648156996951799,-0.1984613313032592,0.9434014490267906,-0.7615054046512357,0.9540995435221433
 non-Indo-European only,all,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,12,7,6,-0.04195804195804196,-0.703225806451613,0.541899441340782,-0.6809815950920245,0.5547703180212015
 non-Indo-European only,nouns,classes vs analogical error,E_classes,I_analog,,6,6,5,0.3714285714285715,-0.8000000000000002,1.0,-0.7419354838709679,1.0
 non-Indo-European only,nouns,classes vs analogical error expected by chance,E_classes,analog_null_mean,,6,6,5,0.3142857142857143,-1.0,1.0,-0.8064516129032258,1.0
@@ -72,11 +72,11 @@ non-Indo-European only,nouns,classes vs error drop from 50% to 90% training data
 non-Indo-European only,nouns,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,6,6,5,0.24077170617153842,-0.8548434457582731,1.0,-1.0,1.0
 non-Indo-European only,nouns,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,6,6,5,-0.14285714285714288,-1.0,1.0,-1.0,0.9393939393939392
 non-Indo-European only,verbs,classes vs analogical error,E_classes,I_analog,,6,6,5,0.942857142857143,0.5151515151515151,1.0,0.1111111111111111,1.0
-non-Indo-European only,verbs,classes vs analogical error expected by chance,E_classes,analog_null_mean,,6,6,5,0.4285714285714286,-0.8000000000000002,1.0,-0.8749999999999999,1.0
+non-Indo-European only,verbs,classes vs analogical error expected by chance,E_classes,analog_null_mean,,6,6,5,0.8285714285714287,0.0,1.0,0.4339622641509435,1.0
 non-Indo-European only,verbs,classes vs majority-class baseline error,E_classes,majority_baseline,,6,6,5,0.7714285714285715,0.0,1.0,0.1111111111111111,1.0
-non-Indo-European only,verbs,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,6,6,5,0.9422163971882652,-0.0728781771313947,1.0,-0.21821789023599256,1.0
+non-Indo-European only,verbs,"classes vs analogical error, chance level held constant",E_classes,I_analog,analog_null_mean,6,6,5,0.8523863560616161,-0.31991016619654766,1.0,-0.40824829046386363,1.0
 non-Indo-European only,verbs,classes vs analogical error as share of chance,E_classes,analog_ratio,,6,6,5,0.8857142857142858,0.19999999999999998,1.0,0.1111111111111111,1.0
-non-Indo-European only,verbs,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,6,6,5,0.7714285714285715,0.0,1.0,-0.10526315789473686,1.0
-non-Indo-European only,verbs,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,6,6,5,0.7714285714285715,0.0,1.0,0.0909090909090909,1.0
-non-Indo-European only,verbs,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,6,6,5,0.9422163971882652,-0.0728781771313947,1.0,-0.21821789023599256,1.0
+non-Indo-European only,verbs,classes vs analogical error below chance (obs - null),E_classes,analog_excess,,6,6,5,0.6,-0.6000000000000001,1.0,-0.5789473684210528,1.0
+non-Indo-European only,verbs,classes vs error drop from 50% to 90% training data,E_classes,analog_gain_50_to_90,,6,6,5,0.942857142857143,0.5151515151515151,1.0,0.6129032258064516,1.0
+non-Indo-European only,verbs,"classes vs analogical error at 90% training, chance held constant",E_classes,analog_train90,analog_null_mean,6,6,5,0.8523863560616161,-0.31991016619654766,1.0,-0.40824829046386363,1.0
 non-Indo-European only,verbs,analogical share of chance vs entropy share of chance,analog_ratio,ratio_w,,6,6,5,0.14285714285714288,-1.0,0.9999999999999999,-1.0,1.0

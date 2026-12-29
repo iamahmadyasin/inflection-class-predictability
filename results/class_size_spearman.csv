@@ -1,10 +1,10 @@
 test,x,y,control,n_tables,rho,ci_lang_lo,ci_lang_hi,ci_genus_lo,ci_genus_hi
 classes vs share of lexemes alone in their class,E_classes,share_singleton,,77,0.9341298179632641,0.8664020403450297,0.9671169917441365,0.8697532385887945,0.9726606500258352
-"classes vs held-out error, chance held constant",E_classes,end_err_out,end_err_out_null,77,0.5931921184854412,0.3926797036820747,0.7309058110789132,0.2735245296532311,0.7767744870968142
-"classes of 2+ vs held-out error, chance held constant",classes_2plus,end_err_out,end_err_out_null,77,0.38701637377910975,0.09157682037918546,0.6267128916898942,-0.053779849992597197,0.6653057022160626
-"classes of 5+ vs held-out error, chance held constant",classes_5plus,end_err_out,end_err_out_null,77,0.21356824054287546,-0.08623646989007316,0.4789238770472348,-0.24100559185697795,0.5765663042746051
-"classes vs held-out error, chance and share alone held constant",E_classes,end_err_out,end_err_out_null + share_singleton,77,0.22716160781172165,-0.047535117453598265,0.46592452253620464,-0.13588775233775743,0.5059952707196391
-"share alone vs held-out error, chance held constant",share_singleton,end_err_out,end_err_out_null,77,0.5673543872399676,0.3478012534360969,0.7305257168399599,0.36010456788724043,0.7402419733167925
+"classes vs held-out error, chance held constant",E_classes,end_err_out,end_err_out_null,77,0.56421915226128,0.3593953595284727,0.7106307028126921,0.252693307949858,0.7508357871014535
+"classes of 2+ vs held-out error, chance held constant",classes_2plus,end_err_out,end_err_out_null,77,0.39273320025679753,0.1380646177181696,0.6224110941072724,0.0048357573379818565,0.6578752277510712
+"classes of 5+ vs held-out error, chance held constant",classes_5plus,end_err_out,end_err_out_null,77,0.21610742182322143,-0.04626111638790852,0.47623239968751135,-0.19665553431375624,0.5663343575189019
+"classes vs held-out error, chance and share alone held constant",E_classes,end_err_out,end_err_out_null + share_singleton,77,0.22688713188140805,-0.05230690145671132,0.46024463683468114,-0.14114210948776215,0.503717455401761
+"share alone vs held-out error, chance held constant",share_singleton,end_err_out,end_err_out_null,77,0.5337450018336924,0.2994700897420084,0.7047631893795532,0.30387549677423137,0.7061257770687575
 "classes of 2+ vs new-minus-known gap, chance held constant",classes_2plus,q_ce_gap,null_mean_w,77,0.48549594333878815,0.2066745683203113,0.7029920927434794,0.23901347765806333,0.6970367012015855
 "classes of 5+ vs new-minus-known gap, chance held constant",classes_5plus,q_ce_gap,null_mean_w,77,0.11341476659589575,-0.1390963018079346,0.3631955132046029,-0.19715803941459226,0.4561859783408914
 "classes vs new-minus-known gap, chance and share alone held constant",E_classes,q_ce_gap,null_mean_w + share_singleton,77,0.12198350532548298,-0.09434099866572745,0.41412414954842297,-0.038500512700772295,0.4709808270553681

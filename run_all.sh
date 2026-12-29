@@ -76,6 +76,9 @@ if [[ "${ANALYSIS_ONLY:-0}" != "1" ]]; then
   $PY src/known_new_null.py "$WORK/pkgs" "$WORK/qumin_out" "$WORK/known_new_null_core.csv" 20 "$NCORES"
   $PY src/known_new_null.py "$WORK/pkgs_added" "$WORK/qumin_added" "$WORK/known_new_null_added.csv" 20 "$NCORES" "$KEPT"
   $PY src/concat_csv.py "$R/known_new_null_by_table.csv" "$WORK/known_new_null_core.csv" "$WORK/known_new_null_added.csv"
+  $PY src/null_strict.py "$WORK/pkgs" "$WORK/qumin_out" "$WORK/null_strict_core.csv" 20 "$NCORES"
+  $PY src/null_strict.py "$WORK/pkgs_added" "$WORK/qumin_added" "$WORK/null_strict_added.csv" 20 "$NCORES" "$KEPT"
+  $PY src/concat_csv.py "$R/null_strict_by_table.csv" "$WORK/null_strict_core.csv" "$WORK/null_strict_added.csv"
   mkdir -p "$WORK/gn_pick" "$WORK/gn_pick_added"
   for f in "$WORK"/gn_frag/*.csv; do LC_ALL=C.UTF-8 Rscript src/gn_fragmentation_pick.R "$f" "$WORK/gn_pick/$(basename "$f")"; done
   for f in "$WORK"/gn_frag_added/*.csv; do LC_ALL=C.UTF-8 Rscript src/gn_fragmentation_pick.R "$f" "$WORK/gn_pick_added/$(basename "$f")"; done
@@ -107,6 +110,7 @@ fi
 $PY src/paralex_neural.py "$R" "$R/paralex" "$R/extended/neural_by_table.csv" "$R/neural_kaggle_3.csv" "$R/paralex"
 $PY src/known_new_analyze.py "$R"
 $PY src/known_new_null_analyze.py "$R"
+$PY src/null_strict_analyze.py "$R"
 $PY src/pareto_test.py "$R"
 $PY src/class_size_analyze.py "$R"
 $PY src/figures.py .

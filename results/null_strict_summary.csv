@@ -1,0 +1,16 @@
+sample,baseline,column,n_tables,n_real_below,median_real,median_baseline,median_ratio
+main,matched-class shuffle,analog_null_mean,77,75,0.1272857142857143,0.5440733333333335,0.27121041468483653
+main,shuffle within the same exponent,err_null_exp,77,74,0.1272857142857143,0.21009809523809528,0.6835455995632405
+main,shuffle within the same applicable patterns,err_null_app,77,74,0.1272857142857143,0.22384809523809523,0.6610186688311689
+Indo-European only,matched-class shuffle,analog_null_mean,43,42,0.1272857142857143,0.5651875000000001,0.2574086019540377
+Indo-European only,shuffle within the same exponent,err_null_exp,43,42,0.1272857142857143,0.21533350840336135,0.6428920527488449
+Indo-European only,shuffle within the same applicable patterns,err_null_app,43,42,0.1272857142857143,0.2260677777777778,0.6284233622519062
+other families only,matched-class shuffle,analog_null_mean,34,33,0.12596666666666667,0.5329630952380953,0.33909132880764686
+other families only,shuffle within the same exponent,err_null_exp,34,32,0.12596666666666667,0.20910738095238096,0.7296173110964702
+other families only,shuffle within the same applicable patterns,err_null_app,34,32,0.12596666666666667,0.2217174542124542,0.7202378364027932
+nouns,matched-class shuffle,analog_null_mean,40,38,0.14132142857142857,0.5717428571428571,0.2786789211206367
+nouns,shuffle within the same exponent,err_null_exp,40,37,0.14132142857142857,0.2259492261904762,0.6238534911262259
+nouns,shuffle within the same applicable patterns,err_null_app,40,38,0.14132142857142857,0.2303561904761905,0.6195834583930468
+verbs,matched-class shuffle,analog_null_mean,37,37,0.12231428571428571,0.4792280952380953,0.26961540155954017
+verbs,shuffle within the same exponent,err_null_exp,37,37,0.12231428571428571,0.18106619047619046,0.7216283414572476
+verbs,shuffle within the same applicable patterns,err_null_app,37,36,0.12231428571428571,0.17923047619047622,0.712437038793444

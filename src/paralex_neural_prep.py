@@ -42,6 +42,10 @@ for name, (repo, par, pos, cite) in LEX.items():
     lexs = sorted(random.sample(lexs, min(N_LEX, len(lexs))))
     random.seed(1)
     cells = sorted(random.sample(core, min(N_CELLS, len(core))))
+    # leave out sampled lexemes with a placeholder such as "#DEF#" (a defective cell) in a
+    # sampled cell: the placeholder is not a form
+    ph = d[d.lexeme.isin(lexs) & d.cell.isin(cells) & d.phon_form.str.contains("#", regex=False)]
+    lexs = [x for x in lexs if x not in set(ph.lexeme)]
     lexs = [x for x in lexs if x in cit.index]
     c = cit[lexs]
     lexs = [x for x in lexs if (c == c[x]).sum() == 1]
