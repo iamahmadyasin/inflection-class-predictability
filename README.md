@@ -1,15 +1,18 @@
-# Inflection classes, chance, and the predictability of known and new words
+# How arbitrary are inflection classes? Stem shape, chance, and the prediction of new words
 
 **Authors:** Ahmad Yasin ([ORCID 0009-0003-2304-6730](https://orcid.org/0009-0003-2304-6730)) · iamahmadyasinedu@gmail.com; Nisa Fatima ([ORCID 0009-0003-4978-4846](https://orcid.org/0009-0003-4978-4846))
 
-This repository contains the analysis pipeline, derived per-table complexity measures, null-model baselines, and figure scripts for a cross-linguistic study of inflectional predictability across 77 noun and verb tables from 50 languages (11 families).
+This repository contains the analysis pipeline, derived per-table complexity measures, null-model baselines, and figure scripts for a cross-linguistic study of how far a word's form reveals its inflection class, across 77 noun and verb tables from 50 languages (11 families). It also holds the plans, scripts and results of two tests planned in advance on unused words (`stem_test/`).
 
 ## Overview
 
-Two major lines of research on morphological complexity appear to point in opposite directions. Cotterell et al. (2019) report a trade-off between paradigm size, counted as the mean number of distinct forms in a paradigm, and irregularity: no language in their sample combines very large paradigms with high irregularity. Guzmán Naranjo (2024) finds that an analogical classifier is less accurate for alternation patterns with higher fragmentation, that is, patterns whose two forms contrast at more separate positions. Using a shared dataset built from UniMorph and cross-checked against phonemic lexicons (Paralex), this project evaluates three measures of integrative complexity (Qumín conditional entropy on known words, an analogical classifier on new, held-out words, and a character-level neural Transformer) against shuffled null models that preserve inflection-class counts and class sizes. It also scores one Qumín-style predictor on both known and new words, computes Guzmán Naranjo's fragmentation with his own analogyR package and his choice of proportion, and applies the Pareto test of Cotterell et al. (2019).
+In a canonical system of inflection classes, nothing in a word's form reveals the class it belongs to (Corbett 2009). This project measures how far real systems depart from that ideal. On tables built from UniMorph, a classifier predicts how held-out words inflect from one of their forms, and its errors are compared with shuffles in which patterns move only among words with the same visible ending. The main test was planned in advance and run on 500 unused words from each of 37 tables, with word families kept apart; a second planned test repeats it on phonemic lexicons from Paralex (French verbs, Estonian nouns and verbs, European Portuguese verbs).
+
+As a second question, the project asks how the number of inflection classes relates to prediction. It evaluates Qumín conditional entropy on known words, an analogical classifier and a character-level neural Transformer on new words, and one Qumín-style predictor scored both ways, each against shuffled null models that preserve inflection-class counts and class sizes. It also computes Guzmán Naranjo's (2024) fragmentation with his own analogyR package and applies the Pareto test of Cotterell et al. (2019).
 
 **Key findings:**
 
+- **Stems help predict inflection beyond the ending:** On 500 unused words per table, the rest of the word lowered the classifier's errors below a shuffle within the same visible ending in 36 of 37 tables, with a median cut of 24% (95% CI [20, 32]); the cut ranges from 6% to 61%. Added to a guesser that sees only the ending, the stem lowered its errors in 31 of 37 tables, with a median cut of 17%, and a post-hoc control left 16.0%. The effect survives merging sound-rule variants and a linear whole-word classifier, and appears in phonemic transcriptions of French, Estonian and Portuguese. It is supported for Indo-European and Uralic; in Turkic it fades once sound rules with exceptions are merged, and the other families are too thinly sampled.
 - **Two unrelated dimensions of size:** Paradigm cell count and inflection-class count are uncorrelated (ρ = +0.02) and point in opposite directions against predictability.
 - **Known words follow chance:** Once the arithmetic chance baseline is held constant, conditional entropy on known words shows no dependence on the number of inflection classes (ρ = +0.02, 95% CI [−0.23, 0.29]), supporting the low conditional entropy conjecture.
 - **New words get harder beyond chance:** Held-out prediction error rises with the number of inflection classes beyond chance, against a shuffle that keeps what each word's visible exponent reveals (ρ = +0.39, 95% CI [0.14, 0.57]) and more clearly against a shuffle that keeps only the classes (ρ = +0.56, [0.36, 0.71]). Against the stricter shuffle the effect holds within Indo-European (ρ = +0.58) but is not detectable in the other families (ρ = +0.21, [−0.31, 0.56]). Against the lenient shuffle it holds in mixed-effects models, with whole-word SVMs, on Epitran IPA and Paralex phonemic lexicons, and with a neural Transformer.
@@ -23,8 +26,11 @@ Two major lines of research on morphological complexity appear to point in oppos
 .
 ├── run_all.sh              # End-to-end pipeline (supports ANALYSIS_ONLY=1)
 ├── requirements.txt        # Python dependencies (pinned versions)
-├── CITATION.cff            # Citation metadata (v0.2.0)
+├── CITATION.cff            # Citation metadata (v0.3.0)
 ├── LICENSE                 # MIT License (code)
+├── stem_test/              # Planned tests on unused words: plans, frozen checksums, scripts, results
+│   ├── phonemic_test/      # The same test on Paralex phonemic lexicons
+│   └── mark_B_check/       # Post-hoc control for the ending-only comparison
 ├── data/
 │   └── sources.tsv         # 63 pinned UniMorph and Paralex repository commits
 ├── patches/
@@ -111,7 +117,7 @@ The neural cross-entropy measure (`src/neural_xent_gpu.py`) was executed on Kagg
 All upstream repositories and exact commit hashes are listed in `data/sources.tsv` and fetched automatically by `src/get_data.sh`:
 
 - **UniMorph:** 59 language repositories from [github.com/unimorph](https://github.com/unimorph) (34 core languages, 25 added languages).
-- **Paralex:** 4 phonemic lexicons from [gitlab.com/sbeniamine](https://gitlab.com/sbeniamine) (Vlexique for French verbs, Eesthetic for Estonian nouns and verbs, VeLePor for European Portuguese verbs, and Aravelex for Arabic verbs, excluded during screening). Sampled words with a placeholder such as "#DEF#" for a defective cell are left out; the neural Paralex results in `results/neural_kaggle_3.csv` were computed before this and still include 11 such Estonian nouns.
+- **Paralex:** 4 phonemic lexicons from [gitlab.com/sbeniamine](https://gitlab.com/sbeniamine) (Vlexique for French verbs, Eesthetic for Estonian nouns and verbs, VeLePor for European Portuguese verbs, and Aravelex for Arabic verbs, excluded during screening). Sampled words with a placeholder such as "#DEF#" for a defective cell are left out; the neural Paralex results in `results/neural_kaggle_3.csv` come from samples that still include 11 such Estonian nouns.
 
 ## Licences
 
@@ -130,9 +136,9 @@ If you use this code or derived dataset, please cite the repository (see `CITATI
 ```bibtex
 @misc{yasin2026inflection,
   author       = {Yasin, Ahmad and Fatima, Nisa},
-  title        = {Inflection classes, chance, and the predictability of known and new words},
+  title        = {How arbitrary are inflection classes? Stem shape, chance, and the prediction of new words},
   year         = {2026},
-  version      = {0.2.0},
+  version      = {0.3.0},
   url          = {https://github.com/iamahmadyasin/inflection-class-predictability}
 }
 ```

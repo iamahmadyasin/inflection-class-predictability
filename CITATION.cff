@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Inflection classes, chance, and the predictability of known and new words"
+title: "How arbitrary are inflection classes? Stem shape, chance, and the prediction of new words"
 authors:
   - given-names: Ahmad
     family-names: Yasin
@@ -9,7 +9,7 @@ authors:
   - given-names: Nisa
     family-names: Fatima
     orcid: "https://orcid.org/0009-0003-4978-4846"
-version: 0.2.0
-date-released: 2026-12-29
+version: 0.3.0
+date-released: 2026-12-30
 license: MIT
 repository-code: "https://github.com/iamahmadyasin/inflection-class-predictability"
