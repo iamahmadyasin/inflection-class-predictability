@@ -114,3 +114,4 @@ $PY src/null_strict_analyze.py "$R"
 $PY src/pareto_test.py "$R"
 $PY src/class_size_analyze.py "$R"
 $PY src/figures.py .
+$PY src/stem_figure.py .

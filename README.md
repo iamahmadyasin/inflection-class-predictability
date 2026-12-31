@@ -37,7 +37,7 @@ As a second question, the project asks how the number of inflection classes rela
 │   └── qumin_patternstore.patch  # Required patch for Qumín 4.0
 ├── kaggle/
 │   └── neural_kaggle.ipynb # GPU notebook for Transformer cross-entropy runs
-├── src/                    # 43 preprocessing, modeling, null, analysis, and figure scripts
+├── src/                    # 48 preprocessing, modeling, null, analysis, and figure scripts
 ├── results/                # Derived per-table measures and correlation summaries
 │   ├── extended/           # Main 77-table analysis (and 86-table candidate set)
 │   ├── nonie/              # 31 added candidate tables
